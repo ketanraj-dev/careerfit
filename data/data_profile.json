@@ -1,0 +1,42 @@
+{
+  "source_rows": 8000,
+  "usable_rows": 7964,
+  "removed_rows": 36,
+  "conflicting_pairs_removed": 6,
+  "unique_resumes": 643,
+  "unique_jobs": 350,
+  "seed": 42,
+  "split_strategy": "70/15/15 resume-grouped random split; source splits pooled to remove resume overlap",
+  "resume_overlap_across_splits": 0,
+  "splits": {
+    "train": {
+      "rows": 5751,
+      "resumes": 450,
+      "labels": {
+        "No Fit": 2850,
+        "Good Fit": 1481,
+        "Potential Fit": 1420
+      }
+    },
+    "validation": {
+      "rows": 1032,
+      "resumes": 96,
+      "labels": {
+        "No Fit": 492,
+        "Potential Fit": 275,
+        "Good Fit": 265
+      }
+    },
+    "test": {
+      "rows": 1181,
+      "resumes": 97,
+      "labels": {
+        "No Fit": 645,
+        "Potential Fit": 286,
+        "Good Fit": 250
+      }
+    }
+  },
+  "job_overlap_train_test": 299,
+  "dataset_sha256": "443f08227750aaebb77c76c4cde6a664f9dce9776c5777f36154ba1e36c04312"
+}

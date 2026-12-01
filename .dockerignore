@@ -1,0 +1,17 @@
+.venv
+.cache
+.git
+__pycache__
+.pytest_cache
+output
+tmp
+runtime
+data/raw
+data/processed/train.jsonl
+data/processed/validation.jsonl
+data/processed/test.jsonl
+mlruns
+mlartifacts
+*.db
+*.db-*
+models/encoder/.cache

@@ -1,0 +1,9 @@
+FICTIONAL DEMONSTRATION RESUME
+
+Profile: Data scientist with three years of experience in Python, SQL, Pandas, NumPy and scikit-learn.
+
+Projects: Built machine learning classification models, used statistics and cross-validation for model evaluation, and designed ETL pipelines. Deployed a Flask REST API on AWS using Docker. Used Git, pytest and GitHub Actions for continuous integration.
+
+Communication: Created data visualization dashboards and communicated results to cross-functional teams. Worked with analysts and software engineers to maintain a reliable data pipeline.
+
+This resume is handwritten example text and does not represent a real person.

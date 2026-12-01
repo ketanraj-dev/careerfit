@@ -1,0 +1,19 @@
+{
+  "dataset": "cnamuangtoun/resume-job-description-fit",
+  "revision": "08978e21714984bb417547d2c0f9b477f5298163",
+  "retrieved_utc": "2026-11-10T19:44:43.777778+00:00",
+  "files": {
+    "train": {
+      "url": "https://huggingface.co/datasets/cnamuangtoun/resume-job-description-fit/resolve/08978e21714984bb417547d2c0f9b477f5298163/train.csv",
+      "sha256": "b86fa488a21258015de1750633a9ac410f701ff96bf533f68978dbe3adec6d40",
+      "bytes": 53437783
+    },
+    "test": {
+      "url": "https://huggingface.co/datasets/cnamuangtoun/resume-job-description-fit/resolve/08978e21714984bb417547d2c0f9b477f5298163/test.csv",
+      "sha256": "f3c48f4cc3559bf192ebb9c241a30c601b5b8b3eee6f1656dd4d26dfd4b0887a",
+      "bytes": 15178234
+    }
+  },
+  "license": "Not specified by uploader",
+  "label_provenance": "Not documented by uploader"
+}
